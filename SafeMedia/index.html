@@ -144,6 +144,42 @@
     }
     
     /* Play Store Rating Widget Styles */
+    .availability-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 22px;
+      padding: 10px 18px;
+      border: 1px solid rgba(255,255,255,.38);
+      border-radius: 999px;
+      background: rgba(255,255,255,.14);
+      color: #fff;
+      font-size: .92rem;
+      font-weight: 600;
+    }
+    .availability-notice {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      margin: 38px 0;
+      padding: 26px;
+      border: 1px solid #f2d28b;
+      border-left: 5px solid #d99116;
+      border-radius: 12px;
+      background: #fff9eb;
+    }
+    .availability-notice h2 {
+      margin-top: 0;
+      color: #80520b;
+      border-bottom: 0;
+    }
+    .availability-notice p { margin-bottom: 12px; }
+    .availability-notice .notice-icon {
+      color: #a56808;
+      font-size: 30px;
+      line-height: 1;
+    }
+    .availability-notice .notice-signoff { margin-bottom: 0; }
     .rating-badge {
       display: inline-flex;
       align-items: center;
@@ -307,18 +343,10 @@
 <header>
   <h1>SafeMedia cleaner for WA – Media Cleaner & Status Saver</h1>
   <p>Reclaim storage space by date • Uncover buried documents • Save statuses offline</p>
-  
-  <a class="rating-badge" href="https://play.google.com/store/apps/details?id=com.yourname.whatsappmediacleaner" target="_blank" rel="noopener">
-    <i class="material-icons store-icon">shop</i>
-    <span><strong>4.8</strong> Play Store Rating</span>
-    <span class="stars">
-      <i class="material-icons">star</i>
-      <i class="material-icons">star</i>
-      <i class="material-icons">star</i>
-      <i class="material-icons">star</i>
-      <i class="material-icons">star</i>
-    </span>
-  </a>
+  <div class="availability-badge">
+    <i class="material-icons">info</i>
+    <span>App update in progress · Temporarily unavailable on Google Play</span>
+  </div>
 </header>
 
 <main>
@@ -355,12 +383,16 @@
     <iframe src="https://www.youtube.com/embed/USrNwdwp6Wg" allowfullscreen></iframe>
   </div>
 
-  <h2>Take Control of Your Device Space</h2>
-  <div class="center-box">
-    <a class="cta" href="https://play.google.com/store/apps/details?id=com.yourname.whatsappmediacleaner" target="_blank">
-      <i class="material-icons">get_app</i> Download on Google Play
-    </a>
-  </div>
+  <section class="availability-notice" aria-labelledby="availability-title">
+    <div class="notice-icon"><i class="material-icons" aria-hidden="true">campaign</i></div>
+    <div>
+      <h2 id="availability-title">Important Notice – App Update in Progress</h2>
+      <p><strong>Our app is temporarily unavailable on the Google Play Store.</strong></p>
+      <p>Google Play raised concerns about the resemblance of our previous app package identifier to the WhatsApp name. We are addressing this issue and preparing a new and improved version with updated branding and a revised package identifier.</p>
+      <p>We remain committed to providing a reliable, privacy-focused tool for managing messaging media and device storage. Thank you for your patience and continued support.</p>
+      <p class="notice-signoff"><strong>— SAFEHEARTS Team</strong></p>
+    </div>
+  </section>
 
   <div class="faq">
     <h2>Frequently Asked Questions</h2>
