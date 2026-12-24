@@ -6,7 +6,7 @@
   <title>SafeHearts – Care, Connect, Protect</title>
   
   <meta name="description" content="SafeHearts builds premium privacy-first Android utility applications and data management platforms that protect data integrity, optimize storage, and solve real-world problems.">
-  <link rel="canonical" href="https://safehearts.it.com/">
+  <link rel="canonical" href="https://safehearts.uk/">
   <link rel="icon" href="/logo.png">
 
   <!-- Premium Typography & Icons -->
@@ -93,14 +93,14 @@
       color: var(--primary);
     }
 
-    /* PREMIUM SAFEMEDIA NAV RATING BADGE */
+    /* WHATSCLEAN WHATSAPP CLEANER NAVIGATION STATUS */
     .nav-app-badge {
       display: inline-flex;
       align-items: center;
       background: #ffffff;
       border: 1px solid rgba(0, 74, 173, 0.16);
       border-radius: 30px;
-      padding: 4px 14px 4px 6px;
+      padding: 5px 14px;
       text-decoration: none;
       transition: var(--transition);
       box-shadow: 0 2px 10px rgba(0, 74, 173, 0.04);
@@ -113,33 +113,58 @@
     .nav-app-badge .app-btn {
       display: flex;
       align-items: center;
-      gap: 6px;
-      background: var(--primary);
-      color: #ffffff;
-      padding: 6px 14px;
-      border-radius: 20px;
+      gap: 7px;
+      color: var(--primary);
       font-size: 0.9rem;
-      font-weight: 600;
-      transition: var(--transition);
-    }
-    .nav-app-badge:hover .app-btn {
-      background: var(--secondary);
+      font-weight: 700;
     }
     .nav-app-badge .app-btn i {
       font-size: 18px;
     }
-    .nav-app-badge .rating-info {
+
+    /* TEMPORARY GOOGLE PLAY AVAILABILITY NOTICE */
+    .availability-notice {
+      max-width: 1000px;
+      margin: 38px auto 0;
+      padding: 26px 30px;
+      background: #ffffff;
+      border: 1px solid rgba(0, 74, 173, 0.16);
+      border-left: 5px solid var(--primary);
+      border-radius: 14px;
+      box-shadow: var(--card-shadow);
+    }
+    .availability-notice h2 {
+      color: var(--primary);
+      font-size: 1.35rem;
+      margin-bottom: 10px;
       display: flex;
       align-items: center;
-      gap: 4px;
-      padding-left: 10px;
-      color: var(--dark);
-      font-size: 0.88rem;
-      font-weight: 600;
+      gap: 9px;
     }
-    .nav-app-badge .rating-info .star-icon {
-      color: #ffca28; /* Google Play Gold */
-      font-size: 18px;
+    .availability-notice p {
+      color: var(--text-main);
+      line-height: 1.7;
+      margin-top: 8px;
+    }
+    .availability-notice .notice-status {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 5px 11px;
+      border-radius: 20px;
+      background: #fff7e6;
+      color: #8a5700;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+    @media (max-width: 768px) {
+      .availability-notice {
+        margin: 28px 16px 0;
+        padding: 22px 20px;
+      }
+      .availability-notice h2 {
+        font-size: 1.15rem;
+      }
     }
 
     /* HERO SPLIT SECTION */
@@ -721,9 +746,8 @@
       .team-grid { grid-template-columns: repeat(2, 1fr); }
       nav { padding: 8px; flex-wrap: wrap; }
       .nav-link { padding: 8px 12px; font-size: 0.88rem; }
-      .nav-app-badge { padding: 3px 10px 3px 4px; }
-      .nav-app-badge .app-btn { padding: 4px 10px; font-size: 0.82rem; }
-      .nav-app-badge .rating-info { font-size: 0.8rem; padding-left: 6px; }
+      .nav-app-badge { padding: 5px 10px; }
+      .nav-app-badge .app-btn { font-size: 0.82rem; }
       section { margin: 60px auto; }
     }
   </style>
@@ -741,14 +765,10 @@
   <nav>
     <a href="/" class="nav-link"><i class="material-icons">home</i> Home</a>
     
-    <!-- Premium SafeMedia Navigation Link + Social Proof Badge Combo -->
+    <!-- WhatsClean WhatsApp Cleaner navigation and current app status -->
     <a href="/SafeMedia/" class="nav-app-badge">
       <span class="app-btn">
-        <i class="material-icons">apps</i> SafeMedia cleaner for WA
-      </span>
-      <span class="rating-info">
-        <strong>4.8</strong>
-        <i class="material-icons star-icon">star</i>
+        <i class="material-icons">apps</i> WhatsClean WhatsApp Cleaner · Update in progress
       </span>
     </a>
 
@@ -764,10 +784,32 @@
     <p>We build privacy-first apps that protect users, strengthen connections, and solve real-world problems.</p>
   </header>
 
-  <!-- SAFEMEDIA VIDEO PREVIEW SECTION -->
+  <!-- GOOGLE PLAY AVAILABILITY NOTICE -->
+  <section class="availability-notice" aria-labelledby="availability-title">
+    <span class="notice-status">TEMPORARILY UNAVAILABLE ON GOOGLE PLAY</span>
+    <h2 id="availability-title">
+      <i class="material-icons" aria-hidden="true">info</i>
+      Important Notice – WhatsClean WhatsApp Cleaner Update
+    </h2>
+    <p>
+      WhatsClean WhatsApp Cleaner is temporarily unavailable on the Google Play Store
+      while we address a concern raised about the resemblance of the previous app's
+      package identifier to the WhatsApp name.
+    </p>
+    <p>
+      We are working on a new and improved version with updated branding and a
+      revised package identifier. Our aim remains to provide a reliable,
+      privacy-focused tool for managing messaging media and device storage.
+    </p>
+    <p><strong>Thank you for your patience and continued support.</strong><br>
+      — SAFEHEARTS Team
+    </p>
+  </section>
+
+  <!-- WHATSCLEAN WHATSAPP CLEANER VIDEO PREVIEW SECTION -->
   <section>
-    <h2 class="section-title">See SafeMedia cleaner for WA In Action</h2>
-    <p class="section-subtitle">Discover how SafeMedia cleaner for WA helps you manage media, recover storage, and protect user privacy.</p>
+    <h2 class="section-title">See WhatsClean WhatsApp Cleaner In Action</h2>
+    <p class="section-subtitle">Discover how WhatsClean WhatsApp Cleaner helps you manage media, recover storage, and protect user privacy.</p>
     
     <div class="video-card-wrapper">
       <!-- ?v=2 forces browsers to load the newly uploaded video file -->
@@ -804,7 +846,7 @@
       <div class="er-body">
         <div class="er-quote">
           <blockquote>
-            “SafeMedia cleaner for WA is a pragmatic option for Android users who need targeted removal of messaging media while keeping processing local to the device.”
+            The review highlights the app as a practical option for Android users who want to remove messaging media selectively while keeping processing on their device.
           </blockquote>
           <p class="er-cite"><b>Download.com staff</b>, CNET Download (Bottom Line)</p>
         </div>
@@ -835,7 +877,7 @@
           Read Full Review on CNET Download <i class="material-icons" aria-hidden="true">open_in_new</i>
         </a>
         <p class="er-note">
-          Review published on CNET Download (Download.com), a Ziff Davis company, written independently by staff editors. SafeMedia cleaner for WA is developed by SAFEHEARTS and is not affiliated with or endorsed by WhatsApp or Meta.
+          Review published on CNET Download (Download.com), a Ziff Davis company, written independently by staff editors. WhatsClean WhatsApp Cleaner is developed by SAFEHEARTS and is not affiliated with or endorsed by WhatsApp or Meta.
         </p>
       </div>
     </div>
@@ -900,7 +942,7 @@
         <div>
           <span class="blog-tag">App Review</span>
           <h3>Best WhatsApp Cleaner for Android (2026)</h3>
-          <p>Discover why SafeMedia cleaner for WA outperforms traditional storage apps with offline privacy, smart date filters, deep document recovery, and status saving.</p>
+          <p>Discover why WhatsClean WhatsApp Cleaner outperforms traditional storage apps with offline privacy, smart date filters, deep document recovery, and status saving.</p>
         </div>
         <a href="/blog/best-whatsapp-cleaner-android.html" class="blog-btn">Read Full Review <i class="material-icons">arrow_forward</i></a>
       </div>
@@ -1005,7 +1047,7 @@
     <p>&copy; 2026 SafeHearts Private Limited. All rights reserved.</p>
     <p>
       <a href="/">Home</a> | 
-      <a href="/safemedia/">SafeMedia cleaner for WA</a> | 
+      <a href="/SafeMedia/">WhatsClean WhatsApp Cleaner</a> | 
       <a href="/privacy.html">Privacy Policy</a>
     </p>
   </footer>
