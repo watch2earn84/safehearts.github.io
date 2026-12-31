@@ -169,7 +169,7 @@
 
     /* ACCA DESKTOP DOWNLOAD SECTION */
     .download-card {
-      max-width: 820px;
+      max-width: 960px;
       margin: 0 auto;
       background: #ffffff;
       border: 1px solid rgba(0, 74, 173, 0.14);
@@ -192,7 +192,41 @@
     .download-meta {
       color: var(--text-muted);
       font-size: 0.98rem;
-      margin-bottom: 22px;
+      margin-bottom: 24px;
+    }
+    .acca-features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      text-align: left;
+      margin-bottom: 26px;
+    }
+    .acca-feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 16px;
+      border-radius: 14px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+    }
+    .acca-feature-item i {
+      flex: none;
+      color: var(--primary);
+      background: #eef4ff;
+      padding: 8px;
+      border-radius: 10px;
+      font-size: 20px;
+    }
+    .acca-feature-item h3 {
+      font-size: 0.98rem;
+      color: var(--dark);
+      margin-bottom: 3px;
+    }
+    .acca-feature-item p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.5;
     }
     .download-actions {
       display: flex;
@@ -858,7 +892,7 @@
     }
     @media (max-width: 768px) {
       header h1 { font-size: 2.3rem; }
-      .statement-grid, .core-values { grid-template-columns: 1fr; }
+      .statement-grid, .core-values, .acca-features-grid { grid-template-columns: 1fr; }
       .team-grid { grid-template-columns: repeat(2, 1fr); }
       nav { padding: 8px; flex-wrap: wrap; }
       .nav-link { padding: 8px 12px; font-size: 0.88rem; }
@@ -905,11 +939,45 @@
   <!-- ACCA PRACTICE PLATFORM DESKTOP DOWNLOAD SECTION -->
   <section id="desktop-download" aria-labelledby="acca-download-title">
     <h2 class="section-title" id="acca-download-title">ACCA Practice Platform – Desktop</h2>
-    <p class="section-subtitle">Download the Windows 64-bit desktop build directly from GitHub Releases and verify integrity with SHA-256.</p>
+    <p class="section-subtitle">Practice CBE-style exams offline with custom questions, a blank workspace, marking submission, and local storage.</p>
 
     <div class="download-card">
-      <span class="download-badge">WINDOWS 64-BIT · v1.0.0</span>
-      <p class="download-meta">ZIP Package (<code>acca-practice-win64-v1.0.0.zip</code>) · Offline-ready CBE workspace</p>
+      <span class="download-badge">WINDOWS 64-BIT · v1.0.0 · 100% LOCAL STORAGE</span>
+      <p class="download-meta">ZIP Package (<code>acca-practice-win64-v1.0.0.zip</code>) · No cloud upload required for your attempts</p>
+
+      <div class="acca-features-grid">
+        <div class="acca-feature-item">
+          <i class="material-icons" aria-hidden="true">upload_file</i>
+          <div>
+            <h3>Upload Your Own Questions</h3>
+            <p>Import custom ACCA questions and scenarios to attempt under timed exam conditions.</p>
+          </div>
+        </div>
+
+        <div class="acca-feature-item">
+          <i class="material-icons" aria-hidden="true">edit_note</i>
+          <div>
+            <h3>Blank Practice Workspace</h3>
+            <p>Start with a clean, distraction-free workspace for calculations, workings, and structured answers.</p>
+          </div>
+        </div>
+
+        <div class="acca-feature-item">
+          <i class="material-icons" aria-hidden="true">task_alt</i>
+          <div>
+            <h3>Submit Attempt for Marking</h3>
+            <p>Finalize and submit completed attempts for review, feedback, or tutor marking.</p>
+          </div>
+        </div>
+
+        <div class="acca-feature-item">
+          <i class="material-icons" aria-hidden="true">sd_storage</i>
+          <div>
+            <h3>Saved Locally on Device</h3>
+            <p>Every answer and draft is saved directly on your device so your study data stays private.</p>
+          </div>
+        </div>
+      </div>
 
       <div class="download-actions">
         <a
